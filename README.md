@@ -101,3 +101,6 @@ Compares the 6 distribution hubs on load and delay performance.
 [Download the .pbix file](https://github.com/zcthinn/Logistics-Performance-Analytics/blob/main/data/Logistics.pbix)
 to explore interactively.
 
+---
+
+© 2026 Zar Chi Thinn. Please do not present this work as your own.
